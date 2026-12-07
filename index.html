@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="WU, Guanchu is a physics undergraduate at HKUST interested in quantum information, superconducting quantum computing, and scientific computing."
+      content="WU, Guanchu is a physics undergraduate at HKUST interested in quantum error correction, quantum information, AMO physics, and scientific computing."
     />
     <title>WU, Guanchu — Homepage</title>
     <link rel="stylesheet" href="styles.css" />
@@ -28,9 +28,9 @@
           <h1 id="profile-name">WU, Guanchu</h1>
           <p class="profile-role">Physics Undergraduate</p>
           <p>
-            The Hong Kong University of Science and Technology<br />
-            Exchange Student at Technical University of Munich<br />
-            Hong Kong SAR / Munich, Germany
+            The Hong Kong University of Science and Technology (HKUST)<br />
+            Exchange Student at Technical University of Munich (Apr – Aug 2026)<br />
+            Hong Kong, China
           </p>
           <p class="contact-lines">
             Email:
@@ -47,22 +47,27 @@
       <section id="research">
         <h2>Research interests</h2>
         <p>
-          Quantum information, with a focus on superconducting quantum computing,
-          quantum error correction, quantum algorithms, and quantum neural networks;
-          atomic, molecular, and optical physics; condensed matter theory; and high
-          energy physics.
+          Quantum information (quantum error correction, superconducting quantum
+          computing, quantum algorithms and quantum neural networks), atomic,
+          molecular and optical physics (quantum optics), and condensed matter
+          theory.
         </p>
 
         <h2>Research experience</h2>
         <div class="entry-list">
           <article class="entry">
             <div>
-              <h3>Quantum Error Correction Capstone Project</h3>
-              <p class="affiliation">HKUST · supervised by Prof. Shiling Huang</p>
+              <h3>Quantum Error Correction with Hyperbolic Surface Codes</h3>
+              <p class="affiliation">HKUST Capstone Research Project · supervised by Prof. Shilin Huang</p>
               <p>
-                Developing a Python workflow for logical-qubit encoding, noise
-                injection, syndrome extraction, and recovery. The project compares
-                logical error rates and state fidelity across physical error models.
+                Constructed and verified a finite {5,4} [[60,8,4]] hyperbolic
+                surface code (a qLDPC code) from a group quotient, derived its
+                X- and Z-check matrices, and implemented circuit-level noisy
+                memory simulations in Stim (using ideal encoded initialisation)
+                comparing standard and correlated PyMatching decoders. Currently
+                preparing covering-space ancilla constructions for homomorphic
+                logical measurements and planning encoded-state preparation and
+                noisy logical-measurement simulations.
               </p>
             </div>
             <time>Aug 2026 — present</time>
@@ -71,11 +76,13 @@
           <article class="entry">
             <div>
               <h3>Superconducting Quantum Computing</h3>
-              <p class="affiliation">Technical University of Munich · Prof. Stefan Filipp</p>
+              <p class="affiliation">Technical University of Munich · supervised by Prof. Stefan Filipp</p>
               <p>
-                Studied transmon and coupled-circuit Hamiltonians analytically and
-                numerically, including spectra, qubit frequency, anharmonicity, and
-                mode structure.
+                Studied transmon and coupled-circuit Hamiltonians analytically
+                and numerically using ladder operators and non-degenerate
+                perturbation theory, and verified energy levels, qubit
+                frequency, anharmonicity and mode structure via numerical
+                diagonalisation in Python.
               </p>
               <div class="research-gallery" aria-label="Superconducting quantum computing figures">
                 <figure>
@@ -111,14 +118,19 @@
 
           <article class="entry">
             <div>
-              <h3>Quantum Computing with NV Centers in Diamond</h3>
-              <p class="affiliation">HKUST UROP · Prof. Sen Yang</p>
+              <h3>Quantum Computing Based on NV Centres in Diamond</h3>
+              <p class="affiliation">HKUST UROP1000 · supervised by Prof. Sen Yang</p>
               <p>
-                Designed an ODMR experiment, developed ICCD camera controls, and
-                integrated pulse and microwave instrumentation to resolve the NV
-                center energy-level splitting.
+                Contributed to the software and instrument-control side of an
+                optically detected magnetic resonance (ODMR) experiment:
+                developed Python driver routines for an ICCD camera (acquisition
+                sequences, fan control and gate-mode functions) and integrated
+                the camera, external pulse generator and microwave generator
+                into a unified timing-control programme, alongside deriving the
+                underlying Rabi oscillation, optical pumping, RWA and ODMR
+                principles.
               </p>
-              <div class="research-gallery" aria-label="NV-center quantum computing figures">
+              <div class="research-gallery" aria-label="NV-centre quantum computing figures">
                 <figure>
                   <a href="assets/images/nv-defect-hamiltonian.png" target="_blank" rel="noreferrer">
                     <img
@@ -144,19 +156,22 @@
         <ul class="project-list">
           <li>
             <strong>Zero-shot control of a simulated robotic arm.</strong>
-            Applied OpenVLA to a block-sorting task and achieved a 64% success rate
-            on unseen color combinations without task-specific fine-tuning.
+            Applied OpenVLA to a simulated block-sorting task and achieved a 64%
+            success rate on unseen colour combinations without task-specific
+            fine-tuning.
           </li>
           <li>
-            <strong>Clinical prediction modeling.</strong>
-            Built and evaluated five models for delayed onset of lactation using
-            data from 701 participants; the best logistic model reached an AUC of
-            0.885.
+            <strong>Clinical prediction modelling.</strong>
+            Built and internally/externally validated five prediction models for
+            delayed onset of lactation using data from 701 participants; the
+            best logistic regression model reached an AUC of 0.885 and
+            calibration slope of 0.996.
           </li>
           <li>
             <strong>Robot-assisted gait training.</strong>
-            Collected and analyzed longitudinal rehabilitation outcomes for 37
-            children with cerebral palsy.
+            Assisted 37 children with cerebral palsy in robot-assisted gait
+            training sessions; collected, organised and cleaned longitudinal
+            rehabilitation outcome data and checked for outliers.
           </li>
         </ul>
       </section>
@@ -167,13 +182,15 @@
           <li>
             <span class="timeline-date">2023 — 2027</span>
             <strong>B.Sc. in Physics, HKUST</strong><br />
-            Major GPA: 3.44/4.30. Dean's List and University Scholarship recipient.
+            Cumulative GPA: 3.365/4.3; Major GPA: 3.44/4.3. Dean's List (Fall
+            2025) and University Scholarship recipient.
           </li>
           <li>
-            <span class="timeline-date">2026</span>
+            <span class="timeline-date">Apr — Aug 2026</span>
             <strong>Exchange Student, Technical University of Munich</strong><br />
-            Coursework in quantum computing, quantum information theory,
-            theoretical quantum optics, and deep learning.
+            Coursework in quantum information theory, introduction to deep
+            learning, advanced concepts of quantum computing (audit) and
+            theoretical quantum optics (audit).
           </li>
         </ul>
       </section>
@@ -181,9 +198,11 @@
       <section id="skills">
         <h2>Technical skills</h2>
         <p>
-          <strong>Programming:</strong> Python, C++, R, NumPy, TensorFlow<br />
-          <strong>Methods:</strong> scientific computing, machine learning, deep
-          learning, statistical modeling, and experimental control<br />
+          <strong>Programming &amp; Tools:</strong> Python, C++, NumPy, SciPy,
+          Stim, PyMatching, TensorFlow<br />
+          <strong>Methods:</strong> quantum error correction simulation,
+          scientific computing, machine learning, deep learning and instrument
+          control<br />
           <strong>Languages:</strong> Mandarin Chinese (native), English (fluent)
         </p>
       </section>
